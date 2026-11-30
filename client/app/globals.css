@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (@media (prefers-color-scheme: dark));
+
+:root {
+  /* AegisX-style palette: teal brand, warm yellow highlight */
+  --background: #f2f5f7;
+  --foreground: #0d2233;
+  --card: #ffffff;
+  --card-foreground: #0d2233;
+  --popover: #ffffff;
+  --popover-foreground: #0d2233;
+  --primary: #0f6b6b;
+  --primary-foreground: #ffffff;
+  --secondary: #dfe9ec;
+  --secondary-foreground: #0d2233;
+  --muted: #e6edf1;
+  --muted-foreground: #52667a;
+  --accent: #0a4f4f;
+  --accent-foreground: #ffffff;
+  --highlight: #f2b705;
+  --destructive: #c0392b;
+  --destructive-foreground: #ffffff;
+  --border: #d6dfe6;
+  --input: #d6dfe6;
+  --ring: #0f6b6b;
+  --chart-1: #0f6b6b;
+  --chart-2: #1d9a94;
+  --chart-3: #f2b705;
+  --chart-4: #0a4f4f;
+  --chart-5: #52667a;
+  --radius: 0.625rem;
+  --sidebar: #f2f5f7;
+  --sidebar-foreground: #0d2233;
+  --sidebar-primary: #0f6b6b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #dfe9ec;
+  --sidebar-accent-foreground: #0d2233;
+  --sidebar-border: #d6dfe6;
+  --sidebar-ring: #0f6b6b;
+}
+
+/* Dark mode follows the visitor's system setting (same as the AegisX page). */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0b1620;
+    --foreground: #e8eff4;
+    --card: #122230;
+    --card-foreground: #e8eff4;
+    --popover: #122230;
+    --popover-foreground: #e8eff4;
+    --primary: #3fc1b8;
+    --primary-foreground: #0b1620;
+    --secondary: #17303f;
+    --secondary-foreground: #e8eff4;
+    --muted: #1a2d3c;
+    --muted-foreground: #9db1c1;
+    --accent: #7fe0d8;
+    --accent-foreground: #0b1620;
+    --destructive: #e5675a;
+    --destructive-foreground: #0b1620;
+    --border: #233648;
+    --input: #233648;
+    --ring: #3fc1b8;
+    --chart-1: #3fc1b8;
+    --chart-2: #7fe0d8;
+    --chart-3: #f2b705;
+    --chart-4: #1d9a94;
+    --chart-5: #9db1c1;
+    --sidebar: #0b1620;
+    --sidebar-foreground: #e8eff4;
+    --sidebar-primary: #3fc1b8;
+    --sidebar-primary-foreground: #0b1620;
+    --sidebar-accent: #17303f;
+    --sidebar-accent-foreground: #e8eff4;
+    --sidebar-border: #233648;
+    --sidebar-ring: #3fc1b8;
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-source), system-ui, sans-serif;
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --color-highlight: var(--highlight);
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  :focus-visible {
+    outline: 3px solid var(--highlight);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
