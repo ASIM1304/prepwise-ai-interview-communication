@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="prepwise-banner.svg" alt="Prepwise AI Interview and Communication Platform" width="100%">
+</p>
+
 \# Prepwise – AI Interview \& Communication
 
 
