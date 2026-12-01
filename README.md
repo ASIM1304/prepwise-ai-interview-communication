@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=""C:\Users\mdasi\OneDrive\Documents\Prepwise\prepwise-banner.svg"" alt="Prepwise AI Interview and Communication Platform" width="100%">
+  <img src="C:\Users\mdasi\OneDrive\Documents\Prepwise\prepwise-banner.svg" alt="Prepwise AI Interview and Communication Platform" width="100%">
 </p>
 
 \# Prepwise – AI Interview \& Communication
